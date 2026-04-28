@@ -1,1 +1,39 @@
-Welcome to the pmvs10a-project-hell-kitchen wiki!
+
+# MealHunter
+
+Мобильное Android-приложение для поиска и подбора рецептов в формате свайп-карточек.
+
+## Навигация
+
+- [Функциональные требования](./requirements.md) — Use Case диаграмма, текстовые сценарии
+- [Диаграмма файлов приложения](./file-diagram.md) — структура проекта и описание слоёв
+- [Дополнительная спецификация](./specification.md) — ограничения, безопасность, надёжность
+- [Схема базы данных](./database.md) — ER-диаграмма и SQL-файл
+- [Презентация проекта](./presentation.md) — распределение задач, архитектура, организация работы
+
+## О проекте
+
+MealHunter позволяет пользователю:
+- Просматривать рецепты свайпами (как в Тиндере)
+- Фильтровать по кухне, диете и типу блюда
+- Искать рецепты по названию
+- Находить блюда по ингредиентам из холодильника
+- Сохранять понравившиеся рецепты в избранное
+
+### Стек технологий
+
+Kotlin, Jetpack Compose, Room, Retrofit, Coil, Coroutines, Spoonacular API, GitHub Actions
+
+### Команда
+
+| Участник | Роль |
+|---|---|
+| Татьяна Вышникова | Team Lead — архитектура, API, навигация, CI/CD |
+| Олег Райцев | Developer — UI-компоненты, экраны Search/Detail, документация |
+| Алеся Ярмош | Developer — Room DB, Repository, Favorites, Fridge, тесты |
+
+### Ссылки
+
+- [Репозиторий](https://github.com/Hell-kitchen/MealHunter)
+- [Spoonacular API Documentation](https://spoonacular.com/food-api/docs)
+
